@@ -7,7 +7,7 @@ license = "MIT"
 requires-python = ">=3.10"
 dependencies = [
     "torch>=2.1",
-    "tokenizers>=0.15",
+    "tokenizers>=0.20",  # older versions can't read the model's tokenizer.json
     "huggingface_hub>=0.20",
     "safetensors>=0.4",
     "numpy>=1.24",  # perevod doesn't use it, but PyTorch warns on import without it

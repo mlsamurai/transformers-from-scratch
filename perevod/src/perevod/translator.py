@@ -5,11 +5,11 @@ from pathlib import Path
 import torch
 from huggingface_hub import snapshot_download
 from safetensors.torch import load_file
-from tokenizers import Tokenizer
 
 from . import decoding
 from .config import GenerationConfig, ModelConfig
 from .model import Seq2Seq
+from .tokenizer import load_tokenizer
 
 MODEL = "xmarva/perevod-en-ru"
 REVISION = "4abc0d63e862ca99d2bd99cd1007e4a9fe47c358"  # tested with this commit
@@ -49,7 +49,7 @@ class Translator:
         network.load_state_dict(load_file(path / "model.safetensors"))
         if device is None:
             device = "cuda" if torch.cuda.is_available() else "cpu"
-        tokenizer = Tokenizer.from_file(str(path / "tokenizer.json"))
+        tokenizer = load_tokenizer(path / "tokenizer.json")
         generation = GenerationConfig.from_dict(settings)
         translator = cls(network.to(device), tokenizer, generation)
         translator.source = source
