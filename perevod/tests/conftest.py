@@ -10,6 +10,7 @@ from perevod import Translator
 from perevod.config import GenerationConfig, ModelConfig
 from perevod.decoding import pad
 from perevod.model import Seq2Seq
+from perevod.tokenizer import load_tokenizer
 
 # a model small enough to train in a second: twenty words, four sentence pairs learned by
 # heart, so that different sentences get different translations
@@ -50,8 +51,8 @@ def learn_pairs(model, tokenizer, steps=200):
 @pytest.fixture(scope="session")
 def tiny_dir(tmp_path_factory):
     path = tmp_path_factory.mktemp("tiny-model")
-    tokenizer = tiny_tokenizer()
-    tokenizer.save(str(path / "tokenizer.json"))
+    tiny_tokenizer().save(str(path / "tokenizer.json"))
+    tokenizer = load_tokenizer(path / "tokenizer.json")
     config = ModelConfig(setup={"norm": "rms", "ffn": "swiglu", "pos": "rope"},
                          vocab_size=len(WORDS), d_model=16, n_heads=2, d_ff=32, n_layers=2,
                          dropout=0.1, max_len=32)
