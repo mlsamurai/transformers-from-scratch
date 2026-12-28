@@ -10,9 +10,9 @@ authors:
   - given-names: Eva
     family-names: Koroleva
     orcid: "https://orcid.org/0009-0005-4637-4176"
-    website: "https://blog.korolevalab.com/"
+    website: "https://modelsofmind.com/"
 repository-code: "https://github.com/mlsamurai/transformers-from-scratch"
-url: "https://blog.korolevalab.com/teaching/transformers-from-scratch/"
+url: "https://modelsofmind.com/teaching/transformers-from-scratch/"
 license: MIT
 keywords:
   - transformers
