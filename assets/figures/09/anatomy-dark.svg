@@ -9,7 +9,7 @@
 </defs>
 <rect width="760" height="540" rx="12" fill="#1A1F26"/>
 <text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">ghcr.io/xmarva/perevod:0.3.1, by hand</text>
-<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">every arrow is a sha256: each level names the next by the hash of its bytes</text>
+<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">every violet arrow is a sha256: each level names the next by the hash of its bytes</text>
 <rect x="14.0" y="70.0" width="220.0" height="36.0" rx="9" fill="#1A1F26" stroke="#4A5361" stroke-width="1.5"/>
 <text x="124.0" y="92.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#E7EAF0" xml:space="preserve">tag 0.3.1</text>
 <polyline points="240.0,88.0 300.0,88.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
@@ -70,5 +70,5 @@
 <rect x="330.0" y="483.0" width="13.8" height="14.0" rx="2" fill="#F0B04A"/>
 <text x="500.0" y="494.0" text-anchor="end" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">36 MB</text>
 <text x="510.0" y="494.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">python -c &quot;from perevod import Tr</text>
-<text x="330.0" y="518.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">the four pale ones are python:3.12-slim</text>
+<text x="330.0" y="518.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">the top four are python:3.12-slim</text>
 </svg>

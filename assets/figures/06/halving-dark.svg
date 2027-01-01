@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="Successive halving with 18 configurations: all train for 0.5 epoch, the best third continues to 1.5 epochs, the best third of those to 4.5, and the winner to 20. The search costs 36 epochs instead of 360 for training every configuration to the end">
-<title>Successive halving with 18 configurations: all train for 0.5 epoch, the best third continues to 1.5 epochs, the best third of those to 4.5, and the winner to 20. The search costs 36 epochs instead of 360 for training every configuration to the end</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" width="760" height="330" role="img" aria-label="Successive halving with 18 configurations: all train for 0.5 epoch, the best third continues to 1.5 epochs, the best third of those to 4.5, and the winner to 20. The search costs 36.5 epochs instead of 360 for training every configuration to the end">
+<title>Successive halving with 18 configurations: all train for 0.5 epoch, the best third continues to 1.5 epochs, the best third of those to 4.5, and the winner to 20. The search costs 36.5 epochs instead of 360 for training every configuration to the end</title>
 <defs>
 <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3B2"/></marker>
 <marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F0B04A"/></marker>
@@ -44,5 +44,5 @@
 <text x="14.0" y="258.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">1 model</text>
 <text x="120.0" y="258.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">to 20 epochs</text>
 <rect x="260.0" y="242.0" width="20.0" height="22.0" rx="3" fill="#9C8CF5"/>
-<text x="14.0" y="316.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#E7EAF0">cost: 36 epochs of training, against 360 to train all 18 to the end</text>
+<text x="14.0" y="316.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#E7EAF0">cost: 36.5 epochs of training, against 360 to train all 18 to the end</text>
 </svg>
