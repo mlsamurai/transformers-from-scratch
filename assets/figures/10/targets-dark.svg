@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" role="img" aria-label="What the student is told about the next word after &#x27;Ты сделал это&#x27;, in four ways. A person&#x27;s translation gives one word all the probability. Label smoothing takes a tenth of it and spreads it over all tokens. The three models give 52, 21 and 20 percent to the three words that mean on purpose. At temperature 2 these three keep 6 percent, and 94 percent goes to the other 15,997 tokens">
+<title>What the student is told about the next word after &#x27;Ты сделал это&#x27;, in four ways. A person&#x27;s translation gives one word all the probability. Label smoothing takes a tenth of it and spreads it over all tokens. The three models give 52, 21 and 20 percent to the three words that mean on purpose. At temperature 2 these three keep 6 percent, and 94 percent goes to the other 15,997 tokens</title>
+<defs>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3B2"/></marker>
+<marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F0B04A"/></marker>
+<marker id="arrow-enc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3CC2B0"/></marker>
+<marker id="arrow-dec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2667C"/></marker>
+<marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9C8CF5"/></marker>
+</defs>
+<rect width="760" height="300" rx="12" fill="#1A1F26"/>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">You did that on … What comes after «Ты сделал это»?</text>
+<text x="14.0" y="101.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">нарочно</text>
+<text x="14.0" y="116.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">on purpose</text>
+<text x="14.0" y="145.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">намеренно</text>
+<text x="14.0" y="160.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">intentionally</text>
+<text x="14.0" y="189.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">специально</text>
+<text x="14.0" y="204.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">on purpose</text>
+<text x="14.0" y="233.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">15,997 others</text>
+<text x="14.0" y="248.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">all other tokens</text>
+<text x="176.0" y="68.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">a person</text>
+<rect x="176.0" y="88.0" width="84.0" height="20.0" rx="2" fill="#F0B04A"/>
+<text x="266.0" y="103.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">100%</text>
+<text x="183.5" y="147.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">0%</text>
+<text x="183.5" y="191.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">0%</text>
+<text x="183.5" y="235.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">0%</text>
+<text x="322.0" y="68.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">label smoothing</text>
+<rect x="322.0" y="88.0" width="75.6" height="20.0" rx="2" fill="#F0B04A"/>
+<text x="403.6" y="103.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">90%</text>
+<text x="329.5" y="147.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">&lt;0.001%</text>
+<text x="329.5" y="191.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">&lt;0.001%</text>
+<rect x="322.0" y="220.0" width="8.4" height="20.0" rx="2" fill="#F0B04A"/>
+<text x="336.4" y="235.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">10%</text>
+<text x="468.0" y="68.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">three models</text>
+<rect x="468.0" y="88.0" width="43.8" height="20.0" rx="2" fill="#9C8CF5"/>
+<text x="517.8" y="103.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">52%</text>
+<rect x="468.0" y="132.0" width="17.6" height="20.0" rx="2" fill="#9C8CF5"/>
+<text x="491.6" y="147.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">21%</text>
+<rect x="468.0" y="176.0" width="16.5" height="20.0" rx="2" fill="#9C8CF5"/>
+<text x="490.5" y="191.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">20%</text>
+<rect x="468.0" y="220.0" width="6.1" height="20.0" rx="2" fill="#9C8CF5"/>
+<text x="480.1" y="235.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">7%</text>
+<text x="614.0" y="68.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">the same, T = 2</text>
+<rect x="614.0" y="88.0" width="2.2" height="20.0" rx="2" fill="#9C8CF5"/>
+<text x="622.2" y="103.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">3%</text>
+<rect x="614.0" y="132.0" width="1.5" height="20.0" rx="2" fill="#9C8CF5"/>
+<text x="621.5" y="147.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">2%</text>
+<rect x="614.0" y="176.0" width="1.5" height="20.0" rx="2" fill="#9C8CF5"/>
+<text x="621.5" y="191.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">2%</text>
+<rect x="614.0" y="220.0" width="79.1" height="20.0" rx="2" fill="#9C8CF5"/>
+<text x="699.1" y="235.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">94%</text>
+<text x="14.0" y="284.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">At T = 2 the three good words are lost among 16,000 tokens.</text>
+</svg>

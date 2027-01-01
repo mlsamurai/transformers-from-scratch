@@ -3,6 +3,7 @@
 The code is the lesson's: batches built from tokens with similar lengths side by side, cross-entropy with label
 smoothing, Adam with a learning rate set before every step, gradient clipping and mixed precision. Only the
 settings that lesson 3 kept in global variables (the special tokens, the vocabulary size) became arguments.
+Lesson 10 trains on two GPUs at once and with a loss of its own, hence `device="cuda:1"`, `rng` and `loss`.
 """
 
 from __future__ import annotations
@@ -75,27 +76,36 @@ def train_steps(
     clip=1.0,
     label_smoothing=0.1,
     device="cuda",
+    loss=None,
+    rng=random,
 ):
-    """`n_steps` training steps over the batches in shuffled order; returns the loss of every step."""
-    use_amp = use_amp and device == "cuda"
-    scaler = torch.amp.GradScaler(device, enabled=use_amp)
+    """`n_steps` training steps over the batches in shuffled order; returns the loss of every step.
+
+    `loss(model, batch)` replaces the cross-entropy; `rng` is a `random.Random` of one's own for runs in threads.
+    """
+    kind = str(device).split(":")[0]  # "cuda:1" is a cuda device too
+    use_amp = use_amp and kind == "cuda"
+    scaler = torch.amp.GradScaler(kind, enabled=use_amp)
     model.train()
     losses = []
     while len(losses) < n_steps:
         order = list(range(len(batches)))
-        random.shuffle(order)  # a new order on every pass over the data
+        rng.shuffle(order)  # a new order on every pass over the data
         for index in order:
             for group in optimizer.param_groups:
                 group["lr"] = schedule(first_step + len(losses))
-            with torch.autocast(device, dtype=torch.float16, enabled=use_amp):
-                loss = batch_loss(model, batches[index], pad_id, label_smoothing, device=device)
+            with torch.autocast(kind, dtype=torch.float16, enabled=use_amp):
+                if loss is None:
+                    value = batch_loss(model, batches[index], pad_id, label_smoothing, device=device)
+                else:
+                    value = loss(model, batches[index])
             optimizer.zero_grad()
-            scaler.scale(loss).backward()
+            scaler.scale(value).backward()
             scaler.unscale_(optimizer)
             torch.nn.utils.clip_grad_norm_(model.parameters(), clip)
             scaler.step(optimizer)
             scaler.update()
-            losses.append(loss.item())
+            losses.append(value.item())
             if len(losses) == n_steps:
                 break
     return losses
@@ -105,10 +115,11 @@ def train_steps(
 def validation_loss(model, batches, pad_id, device="cuda"):
     """Plain cross-entropy per target token, without label smoothing."""
     model.eval()
+    kind = str(device).split(":")[0]
     total, count = 0.0, 0
     for src_ids, tgt_in, tgt_out in batches:
         src_ids, tgt_in, tgt_out = src_ids.to(device), tgt_in.to(device), tgt_out.to(device)
-        with torch.autocast(device, dtype=torch.float16, enabled=device == "cuda"):
+        with torch.autocast(kind, dtype=torch.float16, enabled=kind == "cuda"):
             logits = model(src_ids, tgt_in)
         flat = logits.reshape(-1, logits.shape[-1]).float()
         loss = F.cross_entropy(flat, tgt_out.reshape(-1), ignore_index=pad_id, reduction="sum")

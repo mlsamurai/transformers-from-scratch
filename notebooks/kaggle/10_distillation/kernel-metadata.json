@@ -1,0 +1,14 @@
+{
+  "id": "qmarva/transformers-from-scratch-10-model-distillation",
+  "title": "Transformers from Scratch · 10 Model distillation",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

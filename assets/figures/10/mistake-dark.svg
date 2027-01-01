@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="How the teacher&#x27;s mistake reaches the student. English sentences with &#x27;under the weather&#x27; occur 12 times in people&#x27;s pairs, and none of the 12 translations says &#x27;under the weather&#x27; literally. The teacher translated 33 such sentences, and 22 of them say it literally. Lesson 6&#x27;s model, which learned from people, writes that Tom is a little unwell. The student, which learned from both, writes that Tom is a little below the weather">
+<title>How the teacher&#x27;s mistake reaches the student. English sentences with &#x27;under the weather&#x27; occur 12 times in people&#x27;s pairs, and none of the 12 translations says &#x27;under the weather&#x27; literally. The teacher translated 33 such sentences, and 22 of them say it literally. Lesson 6&#x27;s model, which learned from people, writes that Tom is a little unwell. The student, which learned from both, writes that Tom is a little below the weather</title>
+<defs>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3B2"/></marker>
+<marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F0B04A"/></marker>
+<marker id="arrow-enc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3CC2B0"/></marker>
+<marker id="arrow-dec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2667C"/></marker>
+<marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9C8CF5"/></marker>
+</defs>
+<rect width="760" height="340" rx="12" fill="#1A1F26"/>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">Tom is a bit under the weather.</text>
+<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">Training pairs with “under the weather”. Filled: translated word for word.</text>
+<text x="14.0" y="86.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">people</text>
+<rect x="14.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="34.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="54.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="74.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="94.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="114.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="134.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="154.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="174.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="194.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="214.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="14.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<text x="14.0" y="176.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">0 of 12</text>
+<text x="470.0" y="86.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">the teacher</text>
+<rect x="470.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="490.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="510.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="530.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="550.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="570.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="590.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="610.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="630.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="650.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="670.0" y="98.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="470.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="490.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="510.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="530.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="550.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="570.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="590.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="610.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="630.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="650.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="670.0" y="118.0" width="16.0" height="16.0" rx="3" fill="#9C8CF5"/>
+<rect x="470.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="490.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="510.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="530.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="550.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="570.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="590.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="610.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="630.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="650.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<rect x="670.0" y="138.0" width="16.0" height="16.0" rx="3" fill="#4A5361"/>
+<text x="470.0" y="176.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">22 of 33</text>
+<polyline points="134.0,188.0 134.0,218.0" fill="none" stroke="#F0B04A" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-data)"/>
+<polyline points="200.0,188.0 440.0,218.0" fill="none" stroke="#F0B04A" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-data)"/>
+<polyline points="572.0,188.0 572.0,218.0" fill="none" stroke="#9C8CF5" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-att)"/>
+<text x="14.0" y="244.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">lesson 6&#x27;s model</text>
+<rect x="14.0" y="256.0" width="280.0" height="66.0" rx="9" fill="#20262E" stroke="#4A5361" stroke-width="1.5"/>
+<text x="154.0" y="282.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">Тому немного нездоровится.</text>
+<text x="154.0" y="306.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">Tom is a little unwell</text>
+<text x="430.0" y="244.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">our student</text>
+<rect x="430.0" y="256.0" width="300.0" height="66.0" rx="9" fill="#20262E" stroke="#4A5361" stroke-width="1.5"/>
+<text x="580.0" y="282.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">Том немного под погодой.</text>
+<text x="580.0" y="306.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">Tom is a little below the weather</text>
+</svg>
