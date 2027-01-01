@@ -25,7 +25,7 @@
 <text x="608.0" y="240.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#0B6B60" xml:space="preserve">agent: any machine</text>
 <polyline points="248.0,152.0 466.0,228.0" fill="none" stroke="#6A55D8" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-att)"/>
 <polyline points="466.0,244.0 248.0,172.0" fill="none" stroke="#C27A0E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-data)"/>
-<text x="300.0" y="104.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#5B6575">a configuration</text>
-<text x="300.0" y="226.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#5B6575">the metric, every epoch</text>
+<text x="262.0" y="98.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#5B6575">a configuration</text>
+<text x="256.0" y="250.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#5B6575">the metric, twice an epoch</text>
 <text x="14.0" y="286.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#5B6575">Agents can join and leave at any time; the controller decides what each one trains next.</text>
 </svg>

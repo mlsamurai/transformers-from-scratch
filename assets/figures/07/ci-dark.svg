@@ -18,7 +18,7 @@
 <rect x="14.0" y="242.0" width="150.0" height="40.0" rx="9" fill="#1A1F26" stroke="#4A5361" stroke-width="1.5"/>
 <text x="89.0" y="266.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#E7EAF0" xml:space="preserve">Monday 06:00</text>
 <polyline points="164.0,262.0 196.0,262.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="196.0,110.0 196.0,290.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196.0,102.0 196.0,290.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="196.0,102.0 228.0,102.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
 <rect x="232.0" y="62.0" width="514.0" height="80.0" rx="9" fill="#20262E" stroke="#4A5361" stroke-width="1.5"/>
 <text x="246.0" y="86.0" text-anchor="start" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#F0B04A">test × Python 3.10, 3.13</text>
@@ -46,5 +46,5 @@
 <text x="392.8" y="307.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#7FDCCF" xml:space="preserve">download model</text>
 <rect x="474.4" y="288.0" width="127.5" height="30.0" rx="9" fill="#12302C" stroke="#3CC2B0" stroke-width="1.5"/>
 <text x="538.2" y="307.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#7FDCCF" xml:space="preserve">pytest (slow)</text>
-<text x="14.0" y="346.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">A failing check marks the pull request red; nothing reaches main without the fast tests.</text>
+<text x="14.0" y="346.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">A failing check marks the pull request red; the fast tests run on every change.</text>
 </svg>

@@ -29,6 +29,8 @@ dev = [
     "h5py>=3.16.0",
     "nibabel>=5.4.2",
     "scikit-learn>=1.7.2",
+    "diffusers>=0.35",
+    "scikit-image>=0.24",
 ]
 # the posts in articles/: cortical surfaces and atlases, colour spaces, sample images
 articles = ["nilearn>=0.11", "nibabel>=5.2", "colour-science>=0.4.4", "scikit-image>=0.24"]
@@ -66,6 +68,8 @@ known-first-party = ["build", "citations", "paragraphs", "tfs", "tools"]
 "architectures/_shared/*.py" = ["E402", "I001", "F821", "E501", "B905", "F401"]
 "cogsci/**/*.py" = ["E402", "I001", "F821", "E501", "B905"]
 "cogsci/_shared/*.py" = ["E402", "I001", "F821", "E501", "B905", "F401"]
+"math/**/*.py" = ["E402", "I001", "F821", "E501", "B905"]
+"math/_shared/*.py" = ["E402", "I001", "F821", "E501", "B905", "F401"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

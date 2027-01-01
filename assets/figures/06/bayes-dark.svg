@@ -370,7 +370,7 @@
 <rect x="341.0" y="167.4" width="10.0" height="10.0" rx="5" fill="#F0B04A"/>
 <rect x="579.0" y="157.8" width="10.0" height="10.0" rx="5" fill="#F0B04A"/>
 <rect x="681.0" y="140.0" width="10.0" height="10.0" rx="5" fill="#F0B04A"/>
-<text x="40.0" y="64.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">loss: the true curve (dashed), the model&#x27;s estimate and its uncertainty</text>
+<text x="40.0" y="64.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">loss: the true curve (thin), the model&#x27;s estimate and its uncertainty</text>
 <polyline points="40.0,311.5 45.7,314.6" fill="none" stroke="#3CC2B0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="45.7,314.6 51.4,317.7" fill="none" stroke="#3CC2B0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="51.4,317.7 57.1,320.7" fill="none" stroke="#3CC2B0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>

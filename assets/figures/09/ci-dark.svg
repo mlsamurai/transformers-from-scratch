@@ -8,7 +8,7 @@
 <marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9C8CF5"/></marker>
 </defs>
 <rect width="760" height="300" rx="12" fill="#1A1F26"/>
-<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">The image job: build, build again from scratch, compare, publish</text>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">The image job builds twice and compares the digests</text>
 <rect x="14.0" y="70.0" width="150.0" height="40.0" rx="9" fill="#1A1F26" stroke="#4A5361" stroke-width="1.5"/>
 <text x="89.0" y="94.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#E7EAF0" xml:space="preserve">pull request</text>
 <rect x="14.0" y="130.0" width="150.0" height="40.0" rx="9" fill="#1A1F26" stroke="#4A5361" stroke-width="1.5"/>
@@ -25,11 +25,11 @@
 <text x="550.0" y="124.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">same digest?</text>
 <polyline points="614.0,108.0 652.0,84.0" fill="none" stroke="#9C8CF5" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-att)"/>
 <rect x="656.0" y="64.0" width="90.0" height="36.0" rx="9" fill="#F0B04A" stroke="#F0B04A" stroke-width="1.5"/>
-<text x="701.0" y="86.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#1A1F26" xml:space="preserve">push</text>
+<text x="701.0" y="86.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#1A1F26" xml:space="preserve">pass</text>
 <polyline points="614.0,132.0 652.0,156.0" fill="none" stroke="#F2667C" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-dec)"/>
 <rect x="656.0" y="140.0" width="90.0" height="36.0" rx="9" fill="#391D24" stroke="#F2667C" stroke-width="1.5"/>
 <text x="701.0" y="162.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#F7A1AE" xml:space="preserve">fail</text>
-<text x="656.0" y="120.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">on a tag only</text>
+<text x="236.0" y="60.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">pushed if on a tag</text>
 <text x="14.0" y="214.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">SOURCE_DATE_EPOCH = the commit&#x27;s time · BuildKit v0.34.1 · no attestations</text>
 <text x="14.0" y="240.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">QEMU emulates ARM on the x86 runner, so one job builds both architectures.</text>
 <text x="14.0" y="262.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">The pushed image: ghcr.io/xmarva/perevod:0.3.1, public, pulled without a login.</text>
