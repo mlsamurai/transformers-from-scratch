@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" width="760" height="346" role="img" aria-label="Three ways to get more out of several models. An ensemble runs all three and averages their probabilities, and costs three times as much. Averaging checkpoints takes the weights from several stops of one run and makes one model that costs the same as one. Distillation runs the three models during training only, and leaves one student">
+<title>Three ways to get more out of several models. An ensemble runs all three and averages their probabilities, and costs three times as much. Averaging checkpoints takes the weights from several stops of one run and makes one model that costs the same as one. Distillation runs the three models during training only, and leaves one student</title>
+<defs>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3B2"/></marker>
+<marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F0B04A"/></marker>
+<marker id="arrow-enc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3CC2B0"/></marker>
+<marker id="arrow-dec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2667C"/></marker>
+<marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9C8CF5"/></marker>
+</defs>
+<rect width="760" height="346" rx="12" fill="#1A1F26"/>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">Three ways to use several models</text>
+<text x="484.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">what runs when you translate</text>
+<text x="14.0" y="64.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">ensemble</text>
+<rect x="14.0" y="76.0" width="54.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="41.0" y="99.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">A</text>
+<rect x="76.0" y="76.0" width="54.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="103.0" y="99.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">B</text>
+<rect x="138.0" y="76.0" width="54.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="165.0" y="99.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">C</text>
+<polyline points="202.0,95.0 226.0,95.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="234.0" y="76.0" width="214.0" height="38.0" rx="9" fill="#20262E" stroke="#4A5361" stroke-width="1.5"/>
+<text x="341.0" y="99.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#E7EAF0" xml:space="preserve">average the probabilities</text>
+<polyline points="452.0,95.0 476.0,95.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="484.0" y="76.0" width="36.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="502.0" y="99.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">A</text>
+<rect x="526.0" y="76.0" width="36.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="544.0" y="99.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">B</text>
+<rect x="568.0" y="76.0" width="36.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="586.0" y="99.5" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">C</text>
+<text x="622.0" y="100.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">3 times the work</text>
+<text x="14.0" y="156.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">averaged checkpoints</text>
+<rect x="14.0" y="168.0" width="54.0" height="38.0" rx="9" fill="#12302C" stroke="#3CC2B0" stroke-width="1.5"/>
+<text x="41.0" y="191.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#7FDCCF" xml:space="preserve">1</text>
+<rect x="76.0" y="168.0" width="54.0" height="38.0" rx="9" fill="#12302C" stroke="#3CC2B0" stroke-width="1.5"/>
+<text x="103.0" y="191.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#7FDCCF" xml:space="preserve">2</text>
+<rect x="138.0" y="168.0" width="54.0" height="38.0" rx="9" fill="#12302C" stroke="#3CC2B0" stroke-width="1.5"/>
+<text x="165.0" y="191.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#7FDCCF" xml:space="preserve">3</text>
+<polyline points="202.0,187.0 226.0,187.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="234.0" y="168.0" width="214.0" height="38.0" rx="9" fill="#20262E" stroke="#4A5361" stroke-width="1.5"/>
+<text x="341.0" y="191.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#E7EAF0" xml:space="preserve">average the weights</text>
+<polyline points="452.0,187.0 476.0,187.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="484.0" y="168.0" width="120.0" height="38.0" rx="9" fill="#12302C" stroke="#3CC2B0" stroke-width="1.5"/>
+<text x="544.0" y="191.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#7FDCCF" xml:space="preserve">one model</text>
+<text x="622.0" y="192.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">the work of one</text>
+<text x="14.0" y="248.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">distillation</text>
+<rect x="14.0" y="260.0" width="54.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="41.0" y="283.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">A</text>
+<rect x="76.0" y="260.0" width="54.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="103.0" y="283.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">B</text>
+<rect x="138.0" y="260.0" width="54.0" height="38.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="165.0" y="283.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#C4B9FF" xml:space="preserve">C</text>
+<polyline points="202.0,279.0 226.0,279.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="234.0" y="260.0" width="214.0" height="38.0" rx="9" fill="#20262E" stroke="#4A5361" stroke-width="1.5"/>
+<text x="341.0" y="283.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#E7EAF0" xml:space="preserve">teach their probabilities</text>
+<polyline points="452.0,279.0 476.0,279.0" fill="none" stroke="#9AA3B2" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-muted)"/>
+<rect x="484.0" y="260.0" width="120.0" height="38.0" rx="9" fill="#391D24" stroke="#F2667C" stroke-width="1.5"/>
+<text x="544.0" y="283.6" text-anchor="middle" font-family="IBM Plex Sans" font-size="13" font-weight="500" fill="#F7A1AE" xml:space="preserve">one model</text>
+<text x="622.0" y="284.0" text-anchor="start" font-family="IBM Plex Mono" font-size="11" font-weight="400" fill="#9AA3B2">the work of one</text>
+<text x="14.0" y="330.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">A, B and C are different models; 1, 2 and 3 are stops of one training run.</text>
+</svg>

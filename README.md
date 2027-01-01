@@ -38,7 +38,7 @@ You need to read Python; some PyTorch helps from lesson 2 on.
 
 | | Lesson | Notebook |
 |---|---|---|
-| 10 | Making the translator better with distillation and more data<br>Which helps a small translator most, distillation from a bigger model, synthetic data from its domain, a bigger student or an ensemble. NLLB and LLMs serve as reference points. | coming |
+| 10 | [Making a small translator better with distillation and more data](https://modelsofmind.com/blog/2027/transformers-from-scratch-10-distillation/)<br>What helps a small translator most: another model's translations, soft targets, new sentences, more training, a bigger model or an ensemble. And which of its teacher's mistakes the student learns along the way. | [Kaggle](https://www.kaggle.com/code/qmarva/transformers-from-scratch-10-model-distillation) · [Colab](https://colab.research.google.com/github/mlsamurai/transformers-from-scratch/blob/main/notebooks/colab/10_distillation.ipynb) |
 
 ## What is here
 

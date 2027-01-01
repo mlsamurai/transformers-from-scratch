@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" role="img" aria-label="The three piles of training data to scale: 508 thousand pairs translated by people, 360 thousand where the teacher translated the same English sentences once more, and 1.63 million where it translated new ones">
+<title>The three piles of training data to scale: 508 thousand pairs translated by people, 360 thousand where the teacher translated the same English sentences once more, and 1.63 million where it translated new ones</title>
+<defs>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3B2"/></marker>
+<marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F0B04A"/></marker>
+<marker id="arrow-enc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3CC2B0"/></marker>
+<marker id="arrow-dec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2667C"/></marker>
+<marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9C8CF5"/></marker>
+</defs>
+<rect width="760" height="250" rx="12" fill="#1A1F26"/>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">What a student can learn from</text>
+<text x="14.0" y="62.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">people&#x27;s translations</text>
+<rect x="14.0" y="72.0" width="174.7" height="22.0" rx="3" fill="#F0B04A"/>
+<text x="198.7" y="88.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">0.51 million pairs</text>
+<text x="300.0" y="62.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">Tatoeba&#x27;s pairs, lessons 1 to 9</text>
+<text x="14.0" y="124.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">the same sentences by the teacher</text>
+<rect x="14.0" y="134.0" width="123.6" height="22.0" rx="3" fill="#9C8CF5"/>
+<text x="147.6" y="150.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">0.36 million pairs</text>
+<text x="300.0" y="124.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">one translation for each English sentence</text>
+<text x="14.0" y="186.0" text-anchor="start" font-family="IBM Plex Sans" font-size="14" font-weight="600" fill="#E7EAF0">new sentences by the teacher</text>
+<rect x="14.0" y="196.0" width="560.0" height="22.0" rx="3" fill="#9C8CF5"/>
+<text x="584.0" y="212.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">1.63 million pairs</text>
+<text x="300.0" y="186.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">English sentences of Tatoeba outside our pairs</text>
+</svg>

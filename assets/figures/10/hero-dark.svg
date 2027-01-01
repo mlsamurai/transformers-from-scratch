@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-label="Mozilla&#x27;s English to Portuguese teacher and student, drawn to scale by the size of their files. The teacher is a square of 798 megabytes and scores 52.5 BLEU, the student a small square of 17 megabytes that scores 50.7. In between, the teacher translates sentences and the student learns from them">
+<title>Mozilla&#x27;s English to Portuguese teacher and student, drawn to scale by the size of their files. The teacher is a square of 798 megabytes and scores 52.5 BLEU, the student a small square of 17 megabytes that scores 50.7. In between, the teacher translates sentences and the student learns from them</title>
+<defs>
+<marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9AA3B2"/></marker>
+<marker id="arrow-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F0B04A"/></marker>
+<marker id="arrow-enc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3CC2B0"/></marker>
+<marker id="arrow-dec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F2667C"/></marker>
+<marker id="arrow-att" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9C8CF5"/></marker>
+</defs>
+<rect width="760" height="340" rx="12" fill="#1A1F26"/>
+<text x="14.0" y="28.0" text-anchor="start" font-family="IBM Plex Sans" font-size="16" font-weight="600" fill="#E7EAF0">What Firefox downloads, and who taught it</text>
+<text x="14.0" y="50.0" text-anchor="start" font-family="IBM Plex Sans" font-size="13" font-weight="400" fill="#9AA3B2">English to Portuguese, areas to scale by file size. Time: one test set on one CPU core.</text>
+<rect x="14.0" y="78.0" width="210.0" height="210.0" rx="9" fill="#272144" stroke="#9C8CF5" stroke-width="1.5"/>
+<text x="119.0" y="162.0" text-anchor="middle" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#9C8CF5">teacher</text>
+<text x="119.0" y="190.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">798 MB</text>
+<text x="119.0" y="212.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">192.75M weights</text>
+<text x="14.0" y="316.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">52.5 BLEU, 631 s</text>
+<rect x="286.0" y="107.0" width="202.1" height="28.0" rx="7" fill="#362A14" stroke="#F0B04A" stroke-width="1.5"/>
+<text x="387.0" y="125.2" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="500" fill="#F6C878" xml:space="preserve">sentence → its translation</text>
+<rect x="286.0" y="145.0" width="202.1" height="28.0" rx="7" fill="#362A14" stroke="#F0B04A" stroke-width="1.5"/>
+<text x="387.0" y="163.2" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="500" fill="#F6C878" xml:space="preserve">sentence → its translation</text>
+<rect x="286.0" y="183.0" width="202.1" height="28.0" rx="7" fill="#362A14" stroke="#F0B04A" stroke-width="1.5"/>
+<text x="387.0" y="201.2" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="500" fill="#F6C878" xml:space="preserve">sentence → its translation</text>
+<rect x="286.0" y="221.0" width="202.1" height="28.0" rx="7" fill="#362A14" stroke="#F0B04A" stroke-width="1.5"/>
+<text x="387.0" y="239.2" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" font-weight="500" fill="#F6C878" xml:space="preserve">sentence → its translation</text>
+<polyline points="232.0,183.0 278.0,183.0" fill="none" stroke="#9C8CF5" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-att)"/>
+<polyline points="506.0,183.0 560.0,183.0" fill="none" stroke="#F2667C" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#arrow-dec)"/>
+<rect x="572.0" y="167.7" width="30.7" height="30.7" rx="3" fill="#391D24" stroke="#F2667C" stroke-width="1.5"/>
+<text x="616.0" y="169.0" text-anchor="start" font-family="IBM Plex Sans" font-size="15" font-weight="600" fill="#F2667C">student</text>
+<text x="616.0" y="191.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">17 MB</text>
+<text x="616.0" y="211.0" text-anchor="start" font-family="IBM Plex Mono" font-size="12" font-weight="400" fill="#9AA3B2">15.7M weights</text>
+<text x="572.0" y="316.0" text-anchor="start" font-family="IBM Plex Mono" font-size="13" font-weight="500" fill="#E7EAF0">50.7 BLEU, 17.9 s</text>
+</svg>
